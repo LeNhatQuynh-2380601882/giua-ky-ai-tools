@@ -1,0 +1,65 @@
+# Bảo mật: không bao giờ đẩy khóa API lên GitHub
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+credentials*
+
+# File build & nén
+build/
+/coverage/
+*.apk
+*.aab
+*.ipa
+*.jar
+*.zip
+
+# IDE & công cụ editor
+.vscode/
+.idea/
+.widget_preview/
+*.iml
+*.ipr
+*.iws
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+*.log
+*.class
+*.pyc
+*.swp
+
+# Android
+**/android/**/gradle-wrapper.jar
+**/android/.gradle
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/key.properties
+**/android/local.properties
+**/android/app/debug
+**/android/app/profile
+**/android/app/release
+*.jks
+*.keystore
+GeneratedPluginRegistrant.java
+
+# iOS / macOS
+**/ios/**/DerivedData/
+**/ios/**/Pods/
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/macos/Flutter/ephemeral/
+**/macos/Flutter/GeneratedPluginRegistrant.*
