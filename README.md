@@ -11,7 +11,7 @@
 |---|---|---|
 | Thành viên 1 | Google ML Kit | `lib/features/ml_kit/` |
 | Thành viên 2 | Google Generative AI (Gemini) | `lib/features/gemini_ai/` |
-| Lê Nhật Quỳnh (Nhóm trưởng) | Dart OpenAI | `lib/features/openai/` |
+| Lê Nhật Quỳnh | Dart OpenAI | `lib/features/openai/` |
 | Thành viên 4 | Speech to Text & Flutter TTS | `lib/features/speech_tts/` |
 | Thành viên 5 | OpenCV Dart | `lib/features/opencv/` |
 
