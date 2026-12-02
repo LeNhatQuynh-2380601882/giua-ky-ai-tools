@@ -24,7 +24,12 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(find.text(title), findsOneWidget);
-      expect(find.text('Đang phát triển'), findsOneWidget);
+      if (title == 'Dart OpenAI') {
+        expect(find.text('Chat AI'), findsOneWidget);
+        expect(find.text('Tạo ảnh'), findsOneWidget);
+      } else {
+        expect(find.text('Đang phát triển'), findsOneWidget);
+      }
 
       await tester.tap(find.byType(BackButton));
       await tester.pumpAndSettle();
