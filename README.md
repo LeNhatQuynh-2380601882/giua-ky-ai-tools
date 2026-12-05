@@ -9,7 +9,7 @@
 
 | Thành viên | Chức năng | Thư mục (chỉ được sửa thư mục của mình) |
 |---|---|---|
-| Thành viên 1 | Google ML Kit | `lib/features/ml_kit/` |
+| Phạm Mạnh Trí Huy | Google ML Kit | `lib/features/ml_kit/` |
 | Thành viên 2 | Google Generative AI (Gemini) | `lib/features/gemini_ai/` |
 | Lê Nhật Quỳnh | Dart OpenAI | `lib/features/openai/` |
 | Thành viên 4 | Speech to Text & Flutter TTS | `lib/features/speech_tts/` |
